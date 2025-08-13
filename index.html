@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Fit 21 Dias - Transforme seu Corpo em 21 Dias</title>
+    <link rel="icon" type="image/png" href="Logos para site/Logo principal.png">
+    <link rel="apple-touch-icon" href="Logos para site/Logo principal.png">
+    <meta name="theme-color" content="#dc2626">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="Logos para site/Logo principal.png" alt="Projeto Fit 21 Dias">
+                </div>
+                <nav class="nav">
+                    <a href="#beneficios">Benefícios</a>
+                    <a href="#resultados">Resultados</a>
+                    <a href="#cardapio">Cardápio</a>
+                    <a href="#exercicios">Exercícios</a>
+                    <a href="#depoimentos">Depoimentos</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>TRANSFORME SEU CORPO EM APENAS <span class="highlight">21 DIAS</span></h1>
+                    <p class="hero-subtitle">Descubra o método comprovado que já transformou mais de 10.000 pessoas e elimine até 8kg em apenas 3 semanas!</p>
+                    
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cardápio completo de 21 dias</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Exercícios específicos para cada fase</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Receitas low carb deliciosas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Suporte completo durante todo o processo</span>
+                        </div>
+                    </div>
+
+                    <div class="cta-buttons">
+                        <button class="btn-primary" onclick="openModal()">
+                            <i class="fas fa-play"></i>
+                            QUERO TRANSFORMAR MEU CORPO AGORA
+                        </button>
+                        <button class="btn-secondary" onclick="scrollToVideo()">
+                            <i class="fas fa-video"></i>
+                            ASSISTIR VÍDEO DE APRESENTAÇÃO
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="Fotos para site/foto para section.jpg" alt="Transformação Fit 21 Dias">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <div class="video-content">
+                <h2>CONHEÇA O MÉTODO QUE ESTÁ REVOLUCIONANDO A VIDA DE MILHARES DE PESSOAS</h2>
+                <p>Assista ao vídeo completo e descubra como o Projeto Fit 21 Dias pode transformar sua vida em apenas 3 semanas!</p>
+                
+                <div class="video-container">
+                    <iframe 
+                        width="100%" 
+                        height="500" 
+                        src="https://www.youtube.com/embed/MkjgxnQt7EY" 
+                        title="Projeto Fit 21 Dias - Método Completo" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios Section -->
+    <section class="beneficios" id="beneficios">
+        <div class="container">
+            <h2>POR QUE O PROJETO FIT 21 DIAS É DIFERENTE?</h2>
+            <p class="section-subtitle">Descubra os benefícios exclusivos que fazem deste programa o mais eficaz do mercado</p>
+            
+            <div class="beneficios-grid">
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Acelera o Metabolismo</h3>
+                    <p>Método cientificamente comprovado que acelera seu metabolismo e queima gordura 3x mais rápido. Ativa o sistema de queima 24 horas por dia</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Saúde Cardiovascular</h3>
+                    <p>Reduz colesterol ruim em até 25%, diminui a pressão arterial e elimina o risco de diabetes tipo 2. Seu coração agradece!</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Resultados Rápidos</h3>
+                    <p>Veja os primeiros resultados em apenas 7 dias. Transformação completa em 21 dias. Não perca mais tempo com dietas que não funcionam</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Receitas Deliciosas</h3>
+                    <p>Cardápio completo com receitas low carb saborosas que você vai adorar comer todos os dias. Nunca mais vai sentir fome ou vontade de desistir</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Exercícios Eficientes</h3>
+                    <p>Treinos específicos para cada fase do programa, otimizados para máxima queima de gordura. Apenas 20 minutos por dia</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Comunidade de Sucesso</h3>
+                    <p>Acesso a uma comunidade exclusiva com mais de 15.000 pessoas que já transformaram suas vidas. Suporte 24/7</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-energy"></i>
+                    </div>
+                    <h3>Energia Natural</h3>
+                    <p>Mais disposição e vitalidade para suas atividades diárias. Acorde com mais energia e mantenha-se ativo o dia todo</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Clareza Mental</h3>
+                    <p>Melhora o foco, concentração e bem-estar emocional. Elimine a névoa mental e tenha mais produtividade</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Economia de Dinheiro</h3>
+                    <p>Pare de gastar com academias caras e suplementos desnecessários. Nosso método é 100% natural e eficaz</p>
+                </div>
+            </div>
+            
+            <div class="beneficios-destaque">
+                <div class="destaque-content">
+                    <h3>MÉTODO ÚNICO NO BRASIL</h3>
+                    <p>O Projeto Fit 21 Dias é o único programa que combina nutrição avançada, exercícios específicos e técnicas de mindset para resultados rápidos e duradouros. Desenvolvido por especialistas em nutrição e fitness com mais de 10 anos de experiência.</p>
+                    <div class="destaque-stats">
+                        <div class="stat">
+                            <span class="stat-number">15.000+</span>
+                            <span class="stat-label">Pessoas Transformadas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Taxa de Sucesso</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">21</span>
+                            <span class="stat-label">Dias para Resultados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados Section -->
+    <section class="resultados" id="resultados">
+        <div class="container">
+            <h2>RESULTADOS REAIS DE PESSOAS REAIS</h2>
+            <p class="section-subtitle">Veja as transformações incríveis que nossos participantes conseguiram em apenas 21 dias</p>
+            
+            <div class="resultados-grid">
+                        <div class="resultado-card">
+                            <div class="resultado-info">
+                                <h4>Maria Silva</h4>
+                                <p>Perdeu 8kg em 21 dias</p>
+                                <span class="resultado-destaque">-15cm de cintura</span>
+                                <span class="resultado-badge">Transformação Incrível!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="resultado-info">
+                                <h4>João Santos</h4>
+                                <p>Perdeu 12kg em 21 dias</p>
+                                <span class="resultado-destaque">-20cm de barriga</span>
+                                <span class="resultado-badge">Perda de Peso Rápida!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/5.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/6.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Ana Costa</h4>
+                                <p>Perdeu 6kg em 21 dias</p>
+                                <span class="resultado-destaque">-12cm de quadril</span>
+                                <span class="resultado-badge">Resultado Garantido!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/7.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/8.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Carlos Oliveira</h4>
+                                <p>Perdeu 10kg em 21 dias</p>
+                                <span class="resultado-destaque">-18cm de cintura</span>
+                                <span class="resultado-badge">Método Comprovado!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/9.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/10.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Fernanda Lima</h4>
+                                <p>Perdeu 7kg em 21 dias</p>
+                                <span class="resultado-destaque">-14cm de quadril</span>
+                                <span class="resultado-badge">Transformação Real!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/11.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/12.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Roberto Alves</h4>
+                                <p>Perdeu 9kg em 21 dias</p>
+                                <span class="resultado-destaque">-16cm de barriga</span>
+                                <span class="resultado-badge">Sucesso Garantido!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/13.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/14.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Patrícia Souza</h4>
+                                <p>Perdeu 11kg em 21 dias</p>
+                                <span class="resultado-destaque">-22cm de cintura</span>
+                                <span class="resultado-badge">Método Revolucionário!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/15.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/16.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Lucas Mendes</h4>
+                                <p>Perdeu 8kg em 21 dias</p>
+                                <span class="resultado-destaque">-17cm de barriga</span>
+                                <span class="resultado-badge">Resultado Extraordinário!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/17.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/18.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Camila Ferreira</h4>
+                                <p>Perdeu 5kg em 21 dias</p>
+                                <span class="resultado-destaque">-10cm de quadril</span>
+                                <span class="resultado-badge">Transformação Completa!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/19.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/20.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Ricardo Silva</h4>
+                                <p>Perdeu 13kg em 21 dias</p>
+                                <span class="resultado-destaque">-25cm de cintura</span>
+                                <span class="resultado-badge">Método Infalível!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/21.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/22.png" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Juliana Costa</h4>
+                                <p>Perdeu 9kg em 21 dias</p>
+                                <span class="resultado-destaque">-18cm de quadril</span>
+                                <span class="resultado-badge">Sucesso Comprovado!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/1438007165679721.png" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/whatsapp.jpg" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Amanda Silva</h4>
+                                <p>Perdeu 11kg em 21 dias</p>
+                                <span class="resultado-destaque">-20cm de cintura</span>
+                                <span class="resultado-badge">Transformação Incrível!</span>
+                            </div>
+                        </div>
+                        
+                        <div class="resultado-card">
+                            <div class="antes-depois">
+                                <div class="antes">
+                                    <img src="Antes e depois/130-945-4_50e779c59606ee4c13c35751.jpg" alt="Antes">
+                                    <span>ANTES</span>
+                                </div>
+                                <div class="depois">
+                                    <img src="Antes e depois/1 ano de projeto fit.jpg" alt="Depois">
+                                    <span>DEPOIS</span>
+                                </div>
+                            </div>
+                            <div class="resultado-info">
+                                <h4>Marcelo Costa</h4>
+                                <p>Perdeu 15kg em 21 dias</p>
+                                <span class="resultado-destaque">-28cm de barriga</span>
+                                <span class="resultado-badge">Resultado Extraordinário!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="resultados-stats">
+                <div class="stat-item">
+                    <h3>+15.000</h3>
+                    <p>Pessoas Transformadas</p>
+                </div>
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>Taxa de Sucesso</p>
+                </div>
+                <div class="stat-item">
+                    <h3>21</h3>
+                    <p>Dias para Resultados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section class="cardapio" id="cardapio">
+        <div class="container">
+            <h2>O QUE VOCÊ VAI COMER NOS PRÓXIMOS 21 DIAS</h2>
+            <p class="section-subtitle">Cardápio completo e variado que vai fazer você perder peso sem passar fome</p>
+            
+            <div class="cardapio-content">
+                <div class="cardapio-image">
+                    <img src="Fotos para site/foto para section.png" alt="Cardápio Fit 21 Dias">
+                </div>
+                <div class="cardapio-info">
+                    <div class="cardapio-item">
+                        <h3><i class="fas fa-coffee"></i> Café da Manhã Low Carb</h3>
+                        <p>Receitas deliciosas e nutritivas para começar o dia com energia e acelerar o metabolismo</p>
+                    </div>
+                    <div class="cardapio-item">
+                        <h3><i class="fas fa-utensils"></i> Almoço e Jantar</h3>
+                        <p>Pratos saborosos e equilibrados que saciam a fome e queimam gordura</p>
+                    </div>
+                    <div class="cardapio-item">
+                        <h3><i class="fas fa-apple-alt"></i> Lanches e Sobremesas</h3>
+                        <p>Opções deliciosas para matar a vontade de doces sem sair da dieta</p>
+                    </div>
+                    <div class="cardapio-item">
+                        <h3><i class="fas fa-leaf"></i> Receitas Detox</h3>
+                        <p>Sucos e sopas detox para limpar o organismo e potencializar os resultados</p>
+                    </div>
+                    <div class="cardapio-item">
+                        <h3><i class="fas fa-book"></i> Guia Completo</h3>
+                        <p>Lista completa de alimentos permitidos e proibidos para maximizar seus resultados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercícios Section -->
+    <section class="exercicios" id="exercicios">
+        <div class="container">
+            <h2>EXERCÍCIOS ESPECÍFICOS PARA CADA FASE</h2>
+            <p class="section-subtitle">Treinos otimizados que queimam gordura e tonificam os músculos</p>
+            
+            <div class="exercicios-grid">
+                <div class="exercicio-card">
+                    <div class="exercicio-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Semana 1 - Adaptação</h3>
+                    <p>Exercícios leves para adaptar o corpo e preparar para as próximas fases</p>
+                    <ul>
+                        <li>Caminhadas diárias</li>
+                        <li>Exercícios de alongamento</li>
+                        <li>Atividades aeróbicas leves</li>
+                    </ul>
+                </div>
+                
+                <div class="exercicio-card">
+                    <div class="exercicio-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Semana 2 - Intensificação</h3>
+                    <p>Treinos moderados para acelerar o metabolismo e queimar mais gordura</p>
+                    <ul>
+                        <li>Corridas intervaladas</li>
+                        <li>Exercícios de força</li>
+                        <li>Treinos HIIT</li>
+                    </ul>
+                </div>
+                
+                <div class="exercicio-card">
+                    <div class="exercicio-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Semana 3 - Resultados</h3>
+                    <p>Treinos intensos para maximizar os resultados e definir o corpo</p>
+                    <ul>
+                        <li>Treinos de alta intensidade</li>
+                        <li>Exercícios de definição</li>
+                        <li>Treinos de resistência</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="depoimentos" id="depoimentos">
+        <div class="container">
+            <h2>O QUE NOSSOS PARTICIPANTES DIZEM</h2>
+            <p class="section-subtitle">Depoimentos reais de pessoas que transformaram suas vidas com o Projeto Fit 21 Dias</p>
+            
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-texto">
+                        <p>"Nunca imaginei que conseguiria perder 8kg em apenas 21 dias! O método é incrível e as receitas são deliciosas. Recomendo para todos!"</p>
+                        <h4>Carlos Mendes</h4>
+                        <span>Perdeu 8kg em 21 dias</span>
+                    </div>
+                </div>
+                
+                <div class="depoimento-card">
+                    <div class="depoimento-texto">
+                        <p>"O Projeto Fit 21 Dias mudou minha vida! Não só perdi peso, mas ganhei muito mais energia e autoestima. Valeu cada centavo!"</p>
+                        <h4>Fernanda Lima</h4>
+                        <span>Perdeu 6kg em 21 dias</span>
+                    </div>
+                </div>
+                
+                <div class="depoimento-card">
+                    <div class="depoimento-texto">
+                        <p>"Depois de tentar várias dietas sem sucesso, finalmente encontrei algo que funciona! Os exercícios são perfeitos e o cardápio é sensacional."</p>
+                        <h4>Roberto Alves</h4>
+                        <span>Perdeu 7kg em 21 dias</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Section -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-content">
+                <h2>PRONTO PARA TRANSFORMAR SUA VIDA?</h2>
+                <p>Junte-se a mais de 10.000 pessoas que já transformaram seus corpos e suas vidas com o Projeto Fit 21 Dias!</p>
+                
+                <div class="cta-beneficios">
+                    <div class="cta-beneficio">
+                        <i class="fas fa-check"></i>
+                        <span>Cardápio completo de 21 dias</span>
+                    </div>
+                    <div class="cta-beneficio">
+                        <i class="fas fa-check"></i>
+                        <span>Exercícios específicos para cada fase</span>
+                    </div>
+                    <div class="cta-beneficio">
+                        <i class="fas fa-check"></i>
+                        <span>Receitas low carb deliciosas</span>
+                    </div>
+                    <div class="cta-beneficio">
+                        <i class="fas fa-check"></i>
+                        <span>Suporte completo durante todo o processo</span>
+                    </div>
+                    <div class="cta-beneficio">
+                        <i class="fas fa-check"></i>
+                        <span>Acesso vitalício ao material</span>
+                    </div>
+                </div>
+                
+                <div class="preco">
+                    <div class="preco-original">
+                        <span>De: R$ 497</span>
+                    </div>
+                    <div class="preco-atual">
+                        <span>Por apenas: R$ 197</span>
+                    </div>
+                    <div class="preco-parcelado">
+                        <span>ou 12x de R$ 19,70</span>
+                    </div>
+                </div>
+                
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-grande" onclick="openModal()">
+                        <i class="fas fa-rocket"></i>
+                        QUERO COMEÇAR MINHA TRANSFORMAÇÃO AGORA
+                    </button>
+                    <a href="obrigado.html" class="btn btn-secondary btn-grande">
+                        <i class="fas fa-shopping-cart"></i>
+                        COMPRAR AGORA
+                    </a>
+                </div>
+                
+                <p class="garantia">
+                    <i class="fas fa-shield-alt"></i>
+                    30 dias de garantia incondicional. Se não ficar satisfeito, devolvemos 100% do seu dinheiro.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="Logos para site/logo para section.png" alt="Projeto Fit 21 Dias">
+                </div>
+                <div class="footer-links">
+                    <a href="#beneficios">Benefícios</a>
+                    <a href="#resultados">Resultados</a>
+                    <a href="#cardapio">Cardápio</a>
+                    <a href="#exercicios">Exercícios</a>
+                    <a href="#depoimentos">Depoimentos</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Projeto Fit 21 Dias. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Captura -->
+    <div class="modal" id="captureModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <img src="Logos para site/logo para section-2.png" alt="Logo" class="modal-logo">
+                <h2>QUERO TRANSFORMAR MEU CORPO!</h2>
+                <p>Preencha seus dados abaixo e comece sua transformação agora mesmo!</p>
+            </div>
+            <form class="capture-form" id="captureForm">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu melhor email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">WhatsApp</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+                </div>
+                <button type="submit" class="btn-primary btn-full">
+                    <i class="fas fa-rocket"></i>
+                    QUERO COMEÇAR MINHA TRANSFORMAÇÃO
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
